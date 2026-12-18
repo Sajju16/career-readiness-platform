@@ -1,6 +1,7 @@
 package com.careerready.resume;
 
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.context.annotation.Profile;
 import org.springframework.http.*;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
@@ -10,7 +11,8 @@ import java.io.IOException;
 import java.util.Map;
 
 @Service
-public class SupabaseStorageService {
+@Profile("!local")
+public class SupabaseStorageService implements StorageService {
 
     @Value("${supabase.url}")
     private String supabaseUrl;

@@ -5,7 +5,7 @@ import com.careerready.career.CareerGoal;
 import com.careerready.career.CareerGoalRepository;
 import com.careerready.resume.Resume;
 import com.careerready.resume.ResumeRepository;
-import com.careerready.resume.SupabaseStorageService;
+import com.careerready.resume.StorageService;
 import com.careerready.user.User;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -18,7 +18,7 @@ public class AnalysisService {
     private final ResumeAnalysisRepository analysisRepository;
     private final CareerGoalRepository careerGoalRepository;
     private final ResumeRepository resumeRepository;
-    private final SupabaseStorageService storageService;
+    private final StorageService storageService;
     private final AIServiceClient aiServiceClient;
 
     @Transactional

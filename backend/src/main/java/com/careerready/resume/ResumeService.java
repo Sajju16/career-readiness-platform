@@ -16,7 +16,7 @@ import java.util.UUID;
 public class ResumeService {
 
     private final ResumeRepository resumeRepository;
-    private final SupabaseStorageService storageService;
+    private final StorageService storageService;
 
     private static final long MAX_FILE_SIZE = 5 * 1024 * 1024; // 5MB
 
